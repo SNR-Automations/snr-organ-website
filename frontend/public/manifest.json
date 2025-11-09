@@ -1,0 +1,13 @@
+{
+    "short_name": "SNR Automations",
+    "name": "SNR Automations - AI Automation & SaaS",
+    "icons": [{
+        "src": "logo.jpg",
+        "sizes": "512x512",
+        "type": "image/jpeg"
+    }],
+    "start_url": ".",
+    "display": "standalone",
+    "theme_color": "#FFD700",
+    "background_color": "#0a0a0a"
+}
